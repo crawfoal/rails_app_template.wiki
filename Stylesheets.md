@@ -12,3 +12,6 @@ His article is very well written, and here's my takeaway:
   2) the "wetness" also doesn't matter from a performance / file size perspective because "Gzip favours repetition, so that will almost entirely negate the costs of the slight added filesize"
 
 - You should probably never `@extend` a class, as [is described by Chris at 8 Gram Gorilla](http://8gramgorilla.com/mastering-sass-extends-and-placeholders/) (Harry doesn't really get into this in his post, maybe because it's somewhat well known to be a bad idea?)
+
+My tl;dr:
+> Use `@extend` if you are **extending** something else, use a mixin if you want to **include** some set of properties.
