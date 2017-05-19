@@ -1,3 +1,7 @@
+# Guiding Principles
+- HTML classes should describe the content rather than apply a style.
+- HTML should be kept as minimal as possible - as few elements as possible and preferably just one class per element.
+
 # Mixing vs Extending
 Harry at CSS Wizardry gives a [great explanation](https://csswizardry.com/2014/11/when-to-use-extend-when-to-use-a-mixin/) of this. His tl;dr:
 
